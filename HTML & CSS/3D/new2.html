@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<head>
+   <script>
+    function colcheck(){
+        var c=document.f1.col;
+        for(i=0;i<c.length;i++){
+            if(c[i].checked == true) 
+        {
+            alert("selected college is :::: "+c[i].value);
+        
+        }
+        }
+    }
+
+   </script>
+</head>
+
+<body>
+    <form name="f1" >
+
+        <input type="radio" name="col" value="ADITYA UNIVERSITY"> Aditya <br> 
+        <input type="radio" name="col" value="PRAGATI UNIVERSITY"> Pragati <br>
+        <input type="radio" name="col" value="GIET UNIVERSITY"> Giet <br>
+        <input type="radio" name="col" value="JNTUK"> Jntuk <br>
+        
+        <input type="submit" value="select college" onclick="colcheck()">
+
+    </form>
+    
+</body>
+
+</html>

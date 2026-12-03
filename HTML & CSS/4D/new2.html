@@ -1,0 +1,22 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <form name="f1">
+            <input type="text" id="tf1">
+            <input type="button" id="cse" value="CLICKME">
+            <h1 id="cd">Welcome to CSE</h1>
+
+        </form>
+        <script>
+            var b = document.getElementById("cse");
+            b.addEventListener("click",rocks);
+            var h = document.getElementById("cd");
+            function rocks(){
+                h.style.color = document.getElementById("tf1").value;
+            }
+
+        </script>
+
+    </body>
+</html>

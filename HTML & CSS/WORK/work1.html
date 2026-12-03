@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <script>
+        function imgcheck() {
+            var c = document.f1.col;
+            for (var i=0;i<c.length;i++) {
+                if (c[i].checked == true) {
+                    document.getElementById("img").src = c[i].value;
+                }
+            }
+
+        }
+    </script>
+</head>
+
+<body>
+ <form name="f1">
+
+        <input type="radio" name="col" value="apple.jpg">Apple <br>
+        <input type="radio" name="col" value="mango.jpg">Mango <br>
+        <input type="radio" name="col" value="orange.jpg">Orange <br>
+        <input type="radio" name="col" value="banana.jpg">Banana <br><br>
+
+        <input type="button" value="Show Image"
+               onclick="imgcheck()">
+
+    </form>
+
+    <br>
+    <div> <img id="img" width="250" height="250">
+  </div>
+
+
+</body>
+</html>

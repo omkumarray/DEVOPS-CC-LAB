@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Onchange of the buttons and optiions just using the javascript. -->
+
+<head>
+    <script>
+        function display(){
+            var s= document.forms[0].subjects;
+            console.log(s);
+            alert(s.options[s.selectedIndex].value);
+
+        }
+    </script>
+
+</head>
+
+<body>
+    <form>
+        <center>
+            <select name="subjects" onchange="display()" >
+                <option value="YDP"> Devops </option>
+                <option value="G S N Murthi"> CC </option>
+                <option value="Malleswari"> CD </option>
+            </select>
+        </center>
+    </form>
+    
+</body>
+
+</html>

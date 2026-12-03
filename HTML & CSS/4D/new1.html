@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <script>
+            function add(){
+                var t = document.getElementById("tf1");
+                var x = document.getElementById("courses");
+                var option = new Option(t.value);
+                x.appendChild(option);
+            }
+
+        </script>
+
+    </head>
+    <body>
+        <form action="">
+            <input type="text" id="tf1">
+            <button type="button" onclick="add()">ADD TO CHOICE</button>
+            <select id="courses">
+                <option value="python">PYTHON</option>
+                <option value="java">JAVA</option>
+
+            </select>
+
+        </form>
+
+    </body>
+</html>

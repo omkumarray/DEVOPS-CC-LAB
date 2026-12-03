@@ -1,0 +1,38 @@
+<!--Program to make new color -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function CSE(){
+            var r= document.getElementById("red").value;
+            var g= document.getElementById("green").value;
+            var b= document.getElementById("blue").value;
+
+            var red=parseInt(r);
+            var green=parseInt(g);
+            var blue=parseInt(b);
+
+            var box=document.getElementById("box");
+            box.style.backgroundColor="rgb("+red+","+green+","+blue+")";
+
+            
+        }
+    </script>
+    
+</head>
+<body>
+    <form> 
+        <input type="text" id="red" size="5">
+        <input type="text" id="green" size="5">
+        <input type="text" id="blue" size="5">
+
+        <input type="button" value="rocks" onclick= "CSE()">
+
+        <div id="box" style="height: 200px ; width: 200px; background-color: black; ">
+
+        </div>
+    </form>
+    
+</body>
+</html>
